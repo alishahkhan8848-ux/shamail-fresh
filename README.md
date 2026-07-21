@@ -4,44 +4,54 @@ A modern restaurant website developed for Shamail Café & Grill using Next.js, R
 
 Live Demo
 
-🔗 https://shamail-fresh-r72c.vercel.app/
+https://shamail-fresh-r72c.vercel.app/
 
 Project Overview
 
-This project was developed to create a professional online presence for Shamail Café & Grill. The website allows customers to view the restaurant’s menu, explore the gallery, reserve tables, and learn more about the restaurant through a modern and responsive interface.
+This project was created to build a professional online presence for Shamail Café & Grill. The website allows customers to explore the restaurant, view the menu, browse the gallery, reserve a table, and place online orders through a modern and responsive interface.
 
-The application follows a component-based architecture using React and Next.js, making the code modular, reusable, and easy to maintain.
+The application is built with reusable React components and follows a clean project structure to make the code organized, scalable, and easy to maintain.
 
-Features
+Key Features
 
-• Responsive design for desktop, tablet, and mobile devices
+• Responsive design for all screen sizes
 
 • Interactive restaurant menu
 
-• Gallery section
+• Online ordering page
 
 • Table reservation page
 
-• Online ordering page
+• Gallery section
 
 • Contact page
 
 • Smooth animations
 
+• Fast performance
+
 • Reusable React components
 
-• Optimized performance
-
 Technologies Used
+
 Next.js
+
 React
+
 TypeScript
+
 Tailwind CSS
+
 Framer Motion
+
 React Hook Form
+
 Radix UI
+
 Lucide React Icons
+
 Project Structure
+
 src
 ├── app
 ├── components
@@ -49,56 +59,51 @@ src
 ├── lib
 ├── styles
 └── assets
-Installation
 
-Clone the repository
+Installation
 
 git clone https://github.com/alishahkhan8848-ux/shamail-fresh.git
 
-Go to the project folder
-
 cd shamail-fresh
-
-Install dependencies
 
 npm install
 
-Run the project
-
 npm run dev
 
-Open your browser and visit:
-
-http://localhost:3000
 Screenshots
 
 Home Page
 
-(Add screenshot here)
+Menu
 
-Menu Page
+Online Order
 
-(Add screenshot here)
+About
 
-Gallery Page
+Reviews
 
-(Add screenshot here)
+Contact
 
-Reservation Page
-
-(Add screenshot here)
+Reserve a Table
 
 What I Learned
 
-Developing this project improved my understanding of modern frontend development using Next.js and TypeScript. I gained practical experience in creating reusable React components, building responsive layouts, managing forms, improving performance, and deploying production-ready applications. The project also strengthened my debugging skills, code organization, and GitHub workflow.
+Building this project improved my understanding of modern frontend development with Next.js and TypeScript. I learned how to create reusable React components, build responsive layouts, organize projects effectively, optimize performance, and deploy production-ready applications using Vercel. The project also strengthened my debugging skills, GitHub workflow, and overall software development practices.
 
 Future Improvements
-User Authentication
-Admin Dashboard
-Online Payments
-Order Tracking
-Customer Reviews
-Dark Mode
+
+• User Authentication
+
+• Admin Dashboard
+
+• Online Payment Integration
+
+• Order Tracking
+
+• Customer Reviews
+
+• Dark Mode
+
 Author
 
 Alishah Khan
